@@ -53,7 +53,7 @@ La aplicación sigue el patrón **publish/subscribe** de Kafka:
 ## 📁 Estructura del proyecto
 
 ```
-bitcoin-kafka/
+GD_P5_2026/
 ├── pom.xml                                         # Dependencias Maven
 ├── README.md
 └── src/main/java/gestiondatos/
